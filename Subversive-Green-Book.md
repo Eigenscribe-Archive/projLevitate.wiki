@@ -21,3 +21,5 @@ Arous in the 12th century and spread throughout Spain during the 13th century.
 ## Main Concepts
 _Ein Sof_ = 'not finite'
 
+ ### _Sefirot_
+> "In the book _Sefer Yetzirah_, it says that everything was created by means of the twenty-two letters of the Hebrew alphabet and the ten _sefirot_, which were called NUMBERS 🤯" 
