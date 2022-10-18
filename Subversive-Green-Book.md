@@ -27,3 +27,7 @@ _Ein Sof_ = 'not finite'
 > "in Kabbalah, a _sefirah_ is allegorically depicted as a vessel filled with light."
 >
 > "The _sefirot_ system is the foundation fo all worlds, and the channels for Divine Light."
+
+### Worlds
+#### Tzimtzum = "the occurrence of empty space" or "a place deprived of light"
+- i.e., a vacuum 
