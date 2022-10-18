@@ -12,3 +12,12 @@ Shyfrin, E. (2019, January 31). _From Infinity to Man: The Fundamental Ideas of 
 > "Many people saw mysticism as opposing rationalism. In my view, this is wrong. They are both inseparable parts of Judaism, and ultimately complementary to each other."
 
 ## A Short Introduction to Kabbalah
+> "Kabbalah is a teaching based on the deep understanding of the multi-layered meaning of the Torah. It describes the creation of worlds by the Almighty, the theory of the _sefirot_ (Divine attributes), the laws of functionality and the connection of worlds, the creation of humankind,the human soul, and the role and tasks of humanity in Creation."
+
+Arous in the 12th century and spread throughout Spain during the 13th century. 
+
+> After the Jews were excited from Spain in 1492, the Kabbalah centre moved to Safed in the Land of Isreal. 
+
+## Main Concepts
+_Ein Sof_ = 'not finite'
+
