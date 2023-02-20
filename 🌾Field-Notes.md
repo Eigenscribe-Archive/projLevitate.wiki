@@ -1,4 +1,3 @@
-# Februrary 2023
 2/18/23
 ![subversive network (250x250)](https://user-images.githubusercontent.com/111261353/219901195-4076868e-7e46-4930-ab98-48b0a28e06ee.png)  
 --- 
