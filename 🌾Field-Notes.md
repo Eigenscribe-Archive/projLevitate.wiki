@@ -35,5 +35,5 @@ Transition Matrix:
            0   0   0   0   0   0  1/3 1/3 1/3  0;    % 10
       ];
 ```
-2/20/23
+## 2/20/23
 🔗[Probability Models](https://www.math.wustl.edu/~feres/Math450Lect01.pdf)
