@@ -1,3 +1,5 @@
+## Molecular Geometry 
+
 | Steric Number | Number of Bonded Atoms | Number of Lone Pairs | Molecular Geometry | Hybridization |
 |---------------|------------------------|-----------------------|---------------------|-----------------|
 | 2             | 2                      | 0                     | Linear              | $sp$              |
