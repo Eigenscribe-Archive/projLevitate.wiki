@@ -3,7 +3,7 @@ Welcome to the kuramoto wiki!
 I plan to make this my own personal learning hub for the Kuramoto model and the subversive green book. 
 
 ---
-## 📔Topics of Interest
+## 🫗Brain Dump
 > Time dialation & gravity  
 > Stationary action principle
 >> The Lagranian  
