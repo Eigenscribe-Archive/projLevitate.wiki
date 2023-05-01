@@ -1,9 +1,9 @@
-# Sample Mean $\bar{x}$
+# Sample Mean$
 
 $$ \bar{x} = \frac{1}{n}\sum_{i=1}^{n}{x_i} $$
 - Also denoted $\mu$ (double check)
 
-# Standard Deviation $s$
+# Standard Deviation
 Two Definitions:
 
 $$
@@ -18,3 +18,5 @@ $$
 ***
 📝 In MATLAB, `std(x,1)` returns the standard deviation of a sample data vector `x` according to the second definition  
 - [ ] Figure out when to use which definition (5/1/23)
+
+# Confidence Intervals
