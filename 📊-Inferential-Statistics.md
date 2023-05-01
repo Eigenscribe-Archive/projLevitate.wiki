@@ -1,4 +1,9 @@
-# Standard Deviation `s`
+# Sample Mean $\bar{x}$
+
+$$ \bar{x} = \frac{1}{n}\sum_{i=1}^{n}{x_i} $$
+- Also denoted $\mu$ (double check)
+
+# Standard Deviation $s$
 Two Definitions:
 
 $$
