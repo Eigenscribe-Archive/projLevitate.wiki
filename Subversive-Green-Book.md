@@ -31,3 +31,5 @@ _Ein Sof_ = 'not finite'
 ### Worlds
 #### Tzimtzum = "the occurrence of empty space" or "a place deprived of light"
 - i.e., a vacuum 
+
+![nodes-english](https://github.com/sofiascriber/serendipity/assets/111261353/4499a172-1c45-4cc5-946d-fb86d8bed9b8)
