@@ -24,14 +24,17 @@ _Ein Sof_ = 'not finite'
 >
 > "in Kabbalah, a _sefirah_ is allegorically depicted as a vessel filled with light."
 >
-> "The _sefirot_ system is the foundation fo all worlds, and the channels for Divine Light."
+> "The _sefirot_ system is the foundation for all worlds, and the channels for Divine Light."
+
+# 📙 Terms 
+- **_sefirot_** = Divine attributes; "spiritual worlds"
+- **_sefirah_** = an informational entity (or, vessel) consisting of information pertaining to _Ein Sof_ and the expression of _Ein Sof_ within the system of the _sefirot_
+
+- **light of _sovev_** = information about _Ein Sof_; cannot be percieved by Creation
+- **light of _memalei_** = information about the expression of _Ein Sof_ in the system of the _sefirot_
 
 ### Worlds
 #### Tzimtzum = "the occurrence of empty space" or "a place deprived of light"
 - i.e., a vacuum 
-
-# 📙 Terms 
-- **light of _sovev_** = information about _Ein Sof_; cannot be percieved by Creation
-- **light of _memalei_** = information about the expression of _Ein Sof_ in the system of the _sefirot_
 
 ![nodes-english](https://github.com/sofiascriber/serendipity/assets/111261353/4499a172-1c45-4cc5-946d-fb86d8bed9b8)
